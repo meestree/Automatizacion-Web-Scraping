@@ -1,0 +1,137 @@
+{
+  "iniciarSesion": {
+    "pasos": [
+      {
+        "seleccion": [
+          "seleccionarPorId",
+          "twotabsearchtextbox"
+        ],
+        "acciones": [
+          [
+            "pulsarBoton"
+          ]
+        ]
+      },
+      {
+        "seleccion": [
+          "seleccionarPorId",
+          "twotabsearchtextbox"
+        ],
+        "acciones": [
+          [
+            "borrarTexto"
+          ],
+          [
+            "escribirTexto",
+            "utensiliosde cocina"
+          ]
+        ]
+      },
+      {
+        "seleccion": [
+          "seleccionarPorId",
+          "nav-search-submit-button"
+        ],
+        "acciones": [
+          [
+            "pulsarBoton"
+          ]
+        ]
+      },
+      {
+        "seleccion": [
+          "seleccionarPorId",
+          "nav-search-submit-button"
+        ],
+        "acciones": [
+          [
+            "borrarTexto"
+          ],
+          [
+            "escribirTexto",
+            "Ir"
+          ]
+        ]
+      },
+      {
+        "seleccion": [
+          "seleccionarPorXPATH",
+          "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/span[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[2]/div[1]/a[1]/h2[1]/span[1]"
+        ],
+        "acciones": [
+          [
+            "pulsarBoton"
+          ]
+        ]
+      }
+    ],
+    "url": "https://amazon.es"
+  },
+  "mandoPlay": {
+    "pasos": [
+      {
+        "seleccion": [
+          "seleccionarPorId",
+          "twotabsearchtextbox"
+        ],
+        "acciones": [
+          [
+            "pulsarBoton"
+          ]
+        ]
+      },
+      {
+        "seleccion": [
+          "seleccionarPorId",
+          "twotabsearchtextbox"
+        ],
+        "acciones": [
+          [
+            "borrarTexto"
+          ],
+          [
+            "escribirTexto",
+            "mando ps4"
+          ]
+        ]
+      },
+      {
+        "seleccion": [
+          "seleccionarPorId",
+          "nav-search-submit-button"
+        ],
+        "acciones": [
+          [
+            "pulsarBoton"
+          ]
+        ]
+      },
+      {
+        "seleccion": [
+          "seleccionarPorId",
+          "nav-search-submit-button"
+        ],
+        "acciones": [
+          [
+            "borrarTexto"
+          ],
+          [
+            "escribirTexto",
+            "Ir"
+          ]
+        ]
+      },
+      {
+        "seleccion": [
+          "seleccionarPorXPATH",
+          "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/span[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[2]/div[1]/a[1]/h2[1]/span[1]"
+        ],
+        "acciones": [
+          [
+            "pulsarBoton"
+          ]
+        ]
+      }
+    ]
+  }
+}
